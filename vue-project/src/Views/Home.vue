@@ -2,7 +2,7 @@
 <template>
   <!--hero section-->
 <section class="relative h-screen bg-cover bg-center flex items-center justify-center text-white"
-style="background-image: url('/src/Assets/image2.jpg');"
+style="background-image: url('/src/Assets/safe3.jpg');"
 >
 <div class="bg-black/40 bg-opacity-50 absolute inset-0">
 

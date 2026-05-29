@@ -37,8 +37,8 @@
 <div>
     <h3 class="text-yellow-300 font-bold text-lg mb-3">Contact info</h3>
     <ul class="space-y-2 text-green-300">
-    <li>ireneshema18@gmail.com</li>
-    <li>07986467457</li>
+    <li>mugishailan30@gmail.com</li>
+    <li>0795017807</li>
     <li>Kagugu-Kigali</li>
     </ul>
 </div>

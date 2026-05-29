@@ -1,7 +1,7 @@
 <template>
   <nav class="bg-green-800 text-white flex px-8 py-4 items-center justify-between shadow-lg">
     
-    <img src="../Assets/logo.jpg" alt="" class="h-10 w-10">
+    <img src="../Assets/safe4.jpg" alt="" class="h-10 w-10">
 
     <ul class="flex gap-8 text-sm font-medium justify-end items-center">
 
