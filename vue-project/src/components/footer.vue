@@ -24,11 +24,11 @@
 <div>
     <h3 class="text-yellow-300 font-bold text-lg mb-3">Destinations</h3>
     <ul class="space-y-2 text-sm">
-        <li><RouterLink to="/" class="hover:text-yellow-300">Kigali city</RouterLink></li>
-        <li><RouterLink to="/" class="hover:text-yellow-300">Northern</RouterLink></li>
-       <li><RouterLink to="/" class="hover:text-yellow-300">Western</RouterLink></li>
-       <li><RouterLink to="/" class="hover:text-yellow-300">Southern</RouterLink></li>
-      <li><RouterLink to="/" class="hover:text-yellow-300">Eastern</RouterLink></li>
+        <li><RouterLink to="/Kigalicity" class="hover:text-yellow-300">Kigali City</RouterLink></li>
+        <li><RouterLink to="/Northernregion" class="hover:text-yellow-300">Northern</RouterLink></li>
+       <li><RouterLink to="/Westernregion" class="hover:text-yellow-300">Western</RouterLink></li>
+       <li><RouterLink to="/Southernregion" class="hover:text-yellow-300">Southern</RouterLink></li>
+      <li><RouterLink to="/Easternregion" class="hover:text-yellow-300">Eastern</RouterLink></li>
 
     </ul>
 </div>

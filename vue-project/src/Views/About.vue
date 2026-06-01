@@ -4,7 +4,7 @@
     <div class="relative mx-auto max-w-6xl px-6 py-24">
       <div class="max-w-3xl">
         <p class="text-sm uppercase tracking-[0.35em] text-emerald-300 mb-4">About Us</p>
-        <h1 class="text-4xl md:text-5xl font-bold mb-6">Rwanda is one of developed countries with great tourism potential</h1>
+        <h1 class="text-4xl md:text-5xl font-bold mb-6">Rwanda is one of developed countries with great tourism potential</h1> 
         <p class="text-lg text-slate-200 max-w-2xl">We are a tourism team dedicated to crafting immersive journeys across Rwanda. From gorilla trekking and national parks to cultural villages and city escapes, our goal is to make every visit unforgettable.</p>
       </div>
     </div>

@@ -59,32 +59,32 @@
         </a>
         <ul class="invisible group-hover:visible opacity-0 group-hover:opacity-100 absolute bg-white text-green-900 rounded shadow w-48 mt-2 z-50 transition-all duration-300">
 
-          <li class="px-4 py-2 hover:bg-green-200">
-            <router-link to="/northern">
+              <li class="px-4 py-2 hover:bg-green-200">
+            <router-link to="/Northernregion">
               Northern Province
             </router-link>
           </li>
 
           <li class="px-4 py-2 hover:bg-green-200">
-            <router-link to="/south">
+            <router-link to="/Southernregion">
               Southern Province
             </router-link>
           </li>
 
           <li class="px-4 py-2 hover:bg-green-200">
-            <router-link to="/western">
+            <router-link to="/Westernregion">
               Western Province
             </router-link>
           </li>
 
           <li class="px-4 py-2 hover:bg-green-200">
-            <router-link to="/eastern">
+            <router-link to="/Easternregion">
               Eastern Province
             </router-link>
           </li>
 
           <li class="px-4 py-2 hover:bg-green-200">
-            <router-link to="/kigali">
+            <router-link to="/Kigalicity">
               Kigali City
             </router-link>
           </li>
