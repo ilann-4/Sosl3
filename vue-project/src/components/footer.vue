@@ -47,7 +47,7 @@
 <!--place for copyright-->
 
 <div class="border-t border-green-600 mt-8 pt-4 text-sm text-green">
-<p class="text-center"> ©️ 2026 TEMBERA U RWANDA .All rights reserved</p>
+<p class="text-center"> ©️IMENA MUGISHA Ilan 2026 TEMBERA U RWANDA .All rights reserved</p>~
 
 
 </div>
